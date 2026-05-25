@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script>
+      var aArrey1 = new Array(1, 3, 4);
+      // console.log(aArrey1)
+      // 字面量方式创建，相当于直接赋值一个数组，数组的表现形式使中括号
+      var aArrey2 = [1, 3, 4];
+      // console.log(aArrey2);
+      // alert(aArrey2)
+      // 获取数组的长度
+      alert(aArrey2.length)
+      // 索引（js不支持负数索引）
+      alert(aArrey2[1])
+      // 通过下标修改数据
+      aArrey2[0] = 3
+      console.log(aArrey2)
+      // 追加数据
+      aArrey2.push('享学课堂')
+      console.log(aArrey2)
+      // 删除最后一个数据(弹出)  pop，但不支持下标删除
+      var a = aArrey2.pop()// 输出9
+      console.log(aArrey2)
+      // 插入数据（1、开始删除的索引 2、删除的个数 3、插入的数据）
+      aArrey2.splice(1,0,'苹果')// 在下标为1的位置添加数据
+      aArrey2.splice(2,1)// 从下标2的位置开始删除两个数据
+
+    </script>
+</head>
+<body>
+
+</body>
+</html>

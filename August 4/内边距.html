@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>内边距</title>
+    <style>
+        div.a1 {
+            border: 1px solid black;
+            background-color: red;
+            padding-top: 50px;
+            padding-bottom: 50px;
+            padding-right: 30px;
+            padding-left: 80px;
+        }
+        div.a2 {
+            border: 1px solid black;
+            padding: 25px 50px 75px 100px;
+            background-color: lightblue;
+        }
+        div.a3 {
+            border: 1px solid black;
+            padding: 25px 50px 75px; /*上25 左右50 下75 */
+            background-color: lightblue;
+        }
+        div.a4 {
+            border: 1px solid black;
+            padding: 25px 50px; /*上下25 左右50 */
+            background-color: lightblue;
+        }
+        div.a5 {
+            border: 1px solid black;
+            width: 400px;
+            padding: 250px;
+            box-sizing: border-box;/*为了保持宽度不变*/
+            background-color: lightblue;
+        }
+    </style>
+</head>
+<body>
+<div class="a1">内边距</div>
+<div class="a2">内边距</div>
+<div class="a3">内边距</div>
+<div class="a4">内边距</div>
+<div class="a5">内边距</div>
+</body>
+</html>

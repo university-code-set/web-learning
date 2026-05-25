@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>字符串反转</title>
+    <link href="../../August%202/css/bootstrap.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-10 col-md-offset-1">
+                <div class="panel panel-default">
+                    <div class="panel-heading">
+                        <h3 class="panel-title">
+                            输入相应的字符串点击"反转"将字符串输出到p表签内
+                        </h3>
+                    </div>
+                    <div class="panel-body">
+                        <form role="form">
+                            <div class="form-group">
+                                <label for="exampleInputEmail">请输入反转的字符串</label>
+                                <input type="text" class="form-control" id="inputString0" placeholder="请输入要反转的字符串">
+                            </div>
+                            <button type="button" class="btn btn-primary" id="ReverseButton">反转</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="panel-default">
+                    <div class="panel-heading">
+                        <h3 class="panel-title">实时反转</h3>
+                    </div>
+                    <div class="panel-body">
+                        <form role="form">
+                            <div class="form-group">
+                                <label for="exampleInputEmail">请输入反转的字符串</label>
+                                <input type="text" class="form-control" id="inputSring1" placeholder="请输入要反转的字符串">
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="panel panel-default">
+                    <div class="panel-heading">
+                        <h3 class="panel-title">输出结果</h3>
+                    </div>
+                    <div class="panel-body">
+                        <p id="result_p"></p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script>
+        <!--通过匿名函数对该元素的点击事件进行绑定-->
+        document.getElementById('ReverseButton').onclick = function() {
+            Reverse($('#inputString0').val());
+        };
+        document.getElementById('inputString1').oninput = function () {
+            Reverse(this.value);
+        };
+        // 通过jquery写法 绑定click时间 通过匿名函数的方式
+        $('#ReverseButton').on('click',function () {
+            Reverse($('#inputString0').val());
+        });
+        $('#inputString1').on('input',function () {
+            Reverse(this.value)
+        })
+        function reverseString(string) {
+
+            return string.split("").reverse().join("")//将字符串转换为数组后，进行反转
+        }
+        var Reverse = function (string) {
+            result = reverseString(string);
+            document.getElementById('result_p').innerHTML=result;
+        }
+        // function fanzhuan(string) {
+        //     result = reverseString(string);
+        //     document.getElementById("result_p").innerHTML=result;
+        // }
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=decive-width, initial-scale=1.0">
+    <meta http-equiv="X-UA_Compatilble" content="ie=edge">
+    <title>个人信息登记表</title>
+</head>
+<body>
+  <!-- 把数据提交给web服务器需要使用表单标签<form> -->
+    <form action="https://www.baidu.com" method="post">
+        <p>
+            <label for="name">用户名:</label>
+            <input type="text" id="name" name="username" value="请输入中文">
+            <!--向图片中加入超链接-->
+            <a href="https://www.baidu.com"><img src="../August%204/QQ截图20210505142108.png"></a>
+        </p>
+        <p>
+            <label>密码:</label>
+            <input type="password" name="password">
+        </p>
+        <p>
+            <label>性别:</label>
+            <input type="radio" name="sex" value="0">男
+            <input type="radio" name="sex" value="0">女
+        </p>
+        <p>
+            <label>爱好:</label>
+            <input type="checkbox" name="love" value="学习">学习
+            <input type="checkbox" name="love" value="睡觉">睡觉
+            <input type="checkbox" name="love" value="打游戏">打游戏
+            <input type="checkbox" name="love" value="听音乐">听音乐
+        </p>
+        <p>
+            <label>个人头像:</label>
+            <input type="file" name="pic">
+        </p>
+        <p>
+            <label>个人描述:</label>
+            <textarea name="desc"></textarea>
+        </p>
+        <p>
+            <label>籍贯:</label>
+            <select name="position">
+                <option value="1">北京</option>
+                <option value="2">上海</option>
+                <option value="3">浙江</option>
+                <option value="4">广东</option>
+                <option value="5">广西</option>
+            </select>
+        </p>
+        <p>
+            <input type="submit" value="提交">
+            <input type="reset" value="重置">
+            <input type="checkbox" value="按钮">
+        </p>
+
+
+
+    </form>
+</body>
+</html>

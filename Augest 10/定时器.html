@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <!-- 定时器：根据指定的事件间隔延时调用指定的函数 -->
+    <script>
+      function show(a, b) {
+        alert(tid)
+        clearTimeout(tid)// 销毁计时器
+      }
+      var tid = setTimeout(show, 2000, "张三", 20)
+      function showinfo(a, b) {
+        alert(a + b)
+      }
+      function stop() {
+        //销毁计时器
+        clearInterval(tid)
+      }
+    </script>
+</head>
+<body>
+  <input type="button" value="停止" onclick="stop()">
+</body>
+</html>

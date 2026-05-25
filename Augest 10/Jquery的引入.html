@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <!-- 导入jquery对应的js文件-->
+    <script src="js/jquery-1.12.4.min.js"></script>
+    <!--使用jquery代码需要重新写一个script-->
+    <script>
+        // 原生JavaScript写法
+        window.onload = function() {
+           // 当前页面标签和标签使用的资源数据全部加载完成，onload事件才会触发
+            var Div = document.getElementById('div1')
+            alert(Div)
+        }
+    </script>
+    <script>
+        // jQuery写法  $符号就是jQuery的象征，其本质是一个函数，只不过这个函数名字为美元符号
+        $(function (){
+            var $div = $('#div2')
+            alert($div)
+        })
+        // ready 等待页面标签加载完成以后就执行ready事件，不会等待资源数据加载完成
+
+    </script>
+</head>
+<body>
+    <div id = 'div1'>python</div>
+    <div id = 'div2'>python</div>
+    <img src="d6981cc7-545e-42da-ade0-178f19e5e1b0.jpg" alt="">
+</body>
+</html>
